@@ -1,4 +1,4 @@
-local MUSIC_ID = "125476440612900"
+local MUSIC_ID = "119598380829349"
 local SoundService = game:GetService("SoundService")
 
 local old = SoundService:FindFirstChild("StartupMusic")
